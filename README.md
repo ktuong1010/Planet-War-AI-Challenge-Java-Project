@@ -132,7 +132,7 @@ Or run main class `com.planetwars.Main` from your IDE (with JavaFX on module pat
 - `model` – Planet, Fleet, GameState, Order
 - `engine` – GameEngine (forward model: growth, move, combat)
 - `parser` – MapParser (load map from resource/file)
-- `ai` – Agent, MCTSAgent, FixedOrderAgent, HeuristicEvaluator
+- `ai` – Agent, MCTSAgent, HeuristicEvaluator
 - `game` – GameLoop (two-agent battle + listener)
 - `ui` – GameView, GameCanvas (JavaFX)
 
@@ -151,7 +151,6 @@ Or run main class `com.planetwars.Main` from your IDE (with JavaFX on module pat
 │  │  │  ├─ Main.java             # JavaFX entry point (fixed-size portrait window)
 │  │  │  ├─ ai/                   # AI agents (NPC + helpers)
 │  │  │  │  ├─ Agent.java
-│  │  │  │  ├─ FixedOrderAgent.java
 │  │  │  │  ├─ HeuristicEvaluator.java
 │  │  │  │  └─ MCTSAgent.java
 │  │  │  ├─ engine/
